@@ -1,0 +1,26 @@
+# Credentials and tokens
+.credentials/
+*.json
+!.mcp.json
+!.claude/project-settings.json
+!.claude/settings.local.json
+
+# Session logs and temporary files
+.claude/sessions/
+*.log
+
+# Personal data
+Research/
+
+# System files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# MCP server installations
+.mcp-servers/
+
+# Environment files
+.env
+.env.local

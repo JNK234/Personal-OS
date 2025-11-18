@@ -1,0 +1,70 @@
+{
+  "disableGlobalMcpServers": true,
+  "mcpServers": {
+    "gmail-school": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/Users/jnk789/Desktop/Personal-OS/.mcp-servers/gmail-mcp",
+        "run",
+        "gmail",
+        "--creds-file-path",
+        "/Users/jnk789/Desktop/Personal-OS/.credentials/client_secret_870041009851-57d331g1c9u3iqtetvdhii798qgu2jr5.apps.googleusercontent.com.json",
+        "--token-path",
+        "/Users/jnk789/Desktop/Personal-OS/.credentials/gmail-token-school.json"
+      ]
+    },
+    "gmail-personal": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/Users/jnk789/Desktop/Personal-OS/.mcp-servers/gmail-mcp",
+        "run",
+        "gmail",
+        "--creds-file-path",
+        "/Users/jnk789/Desktop/Personal-OS/.credentials/client_secret_870041009851-57d331g1c9u3iqtetvdhii798qgu2jr5.apps.googleusercontent.com.json",
+        "--token-path",
+        "/Users/jnk789/Desktop/Personal-OS/.credentials/gmail-token-personal.json"
+      ]
+    },
+    "calendar-school": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/Users/jnk789/Desktop/Personal-OS/.mcp-servers/Google_Calendar_MCP",
+        "run",
+        "python",
+        "calendar_mcp.py"
+      ]
+    },
+    "calendar-personal": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/Users/jnk789/Desktop/Personal-OS/.mcp-servers/Google_Calendar_MCP_Personal",
+        "run",
+        "python",
+        "calendar_mcp.py"
+      ]
+    },
+    "memory": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory"]
+    },
+    "obsidian": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-obsidian",
+        "/Users/jnk789/Library/Mobile Documents/iCloud~md~obsidian/Documents/Brain"
+      ]
+    },
+    "time": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-time",
+        "--local-timezone=America/Chicago"
+      ]
+    }
+  }
+}
